@@ -38,7 +38,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/your-repo/one-page-answer.git
+git clone https://github.com/PalmerXiao/OnePageAnswer.git
 cd one-page-answer
 ```
 
